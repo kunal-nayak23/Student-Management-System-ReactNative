@@ -1,0 +1,14 @@
+{
+  "name": "fullStack-26",
+  "slug": "fullStack-26",
+  "scheme": "fullstack",
+  "version": "1.0.0",
+  "userInterfaceStyle": "automatic",
+  "experiments": {
+    "typedRoutes": true
+  },
+  "plugins": [
+    "expo-router",
+    "expo-secure-store"
+  ]
+}
